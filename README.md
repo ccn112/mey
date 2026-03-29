@@ -1,3 +1,42 @@
+# RealEstateApp
+
+Ứng dụng bất động sản phong cách iPhone 17, phát triển bằng React Native (TypeScript).
+
+## Tính năng chính
+- Đăng nhập hiện đại
+- Màn hình bảng hàng (bảng sản phẩm) với giao diện như thiết kế đính kèm
+- Header, tab, bottom menu bo góc, hiệu ứng mượt, icon hiện đại
+- Điều hướng bằng React Navigation
+- Style hiện đại với styled-components
+
+## Cài đặt
+```sh
+cd RealEstateApp
+npm install
+```
+
+## Chạy ứng dụng
+### Android
+```sh
+npx react-native run-android
+```
+### iOS
+```sh
+npx react-native run-ios
+```
+
+## Thư viện sử dụng
+- @react-navigation/native, @react-navigation/bottom-tabs, @react-navigation/native-stack
+- react-native-screens, react-native-safe-area-context
+- styled-components
+- react-native-vector-icons
+
+## Ghi chú
+- Một số icon, hình ảnh là placeholder, cần thay thế bằng asset thực tế khi triển khai chính thức.
+- UI mô phỏng theo phong cách iOS mới nhất, tối ưu cho trải nghiệm di động.
+
+---
+
 This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
 
 # Getting Started
